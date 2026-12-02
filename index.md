@@ -142,6 +142,8 @@ Hi! 这里是小不可爱的个人主页.
 
 [Town 3](./files/music/Town_3.mp3) - RPG Maker MV
 
+[Last Man Standing](./files/music/Last_Man_Standing.flac) - Nine Sols
+
 [Ode to the Bridge Builder](./files/music/Ode_to_the_Bridge_Builder.flac) - World of Goo
 
 [Restoring the Light, Facing the Dark](./files/music/Restoring_the_Light_Facing_the_Dark.flac) - Ori and the Blind Forest
