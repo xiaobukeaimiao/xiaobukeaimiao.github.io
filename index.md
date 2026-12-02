@@ -134,7 +134,7 @@ Hi! 这里是小不可爱的个人主页.
 
 [星茶会](./files/music/星茶会.flac) - 灰澈
 
-[Brainiac Maniac](./files/music/Brainiac_Maniac.flac) - Plants vs Zombies
+[Brainiac Maniac](./files/music/Brainiac_Maniac.flac) - Plants vs. Zombies
 
 [North](./files/music/North.wav) - ENDER LILIS: Quietus of the Knights
 
