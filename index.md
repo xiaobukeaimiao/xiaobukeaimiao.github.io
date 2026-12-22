@@ -118,17 +118,15 @@ Hi! 这里是小不可爱的个人主页.
 
 ## 音乐
 
-[In Wonderment of Winter](./files/music/In_Wonderment_of_Winter.flac) - Ori and the Will of the Wisps
-
 [Outer Wilds](./files/music/Outer_Wilds.flac) - Outer Wilds
 
 [City of Tears](./files/music/City_of_Tears.flac) - Hollow Knight
 
+[Fleatopia](./files/music/Fleatopia.flac) - Hollow Knight: Silksong
+
 [遺サレタ場所/斜光](./files/music/遺サレタ場所_斜光.flac) - NieR: Automata
 
-[Symbiosis](./files/music/Symbiosis.flac) - ENDER MAGNOLIA: Bloom in the Mist
-
-[Fleatopia](./files/music/Fleatopia.flac) - Silksong
+[Joy of Remembrance](./files/music/Joy_of_Remembrance.flac) - Celeste
 
 [Pillars of Creation Mix](./files/music/Pillars_of_Creation_Mix.flac) - Strawberry Jam (Celeste)
 
@@ -136,7 +134,9 @@ Hi! 这里是小不可爱的个人主页.
 
 [Brainiac Maniac](./files/music/Brainiac_Maniac.flac) - Plants vs. Zombies
 
-[North](./files/music/North.wav) - ENDER LILIS: Quietus of the Knights
+[North](./files/music/North.wav) - ENDER LILIES: Quietus of the Knights
+
+[Symbiosis](./files/music/Symbiosis.flac) - ENDER MAGNOLIA: Bloom in the Mist
 
 [繰り返す季節の中で](./files/music/繰り返す季節の中で.wav) - ISLAND
 
@@ -148,4 +148,4 @@ Hi! 这里是小不可爱的个人主页.
 
 [Restoring the Light, Facing the Dark](./files/music/Restoring_the_Light_Facing_the_Dark.flac) - Ori and the Blind Forest
 
-[Joy of Rememberance](./files/music/Joy_of_Remembrance.flac) - Celeste
+[In Wonderment of Winter](./files/music/In_Wonderment_of_Winter.flac) - Ori and the Will of the Wisps
