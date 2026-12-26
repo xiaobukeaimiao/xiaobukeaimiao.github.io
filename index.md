@@ -134,6 +134,8 @@ Hi! 这里是小不可爱的个人主页.
 
 [Brainiac Maniac](./files/music/Brainiac_Maniac.flac) - Plants vs. Zombies
 
+[Sweden](./files/music/Sweden.flac) - Minecraft
+
 [North](./files/music/North.wav) - ENDER LILIES: Quietus of the Knights
 
 [Symbiosis](./files/music/Symbiosis.flac) - ENDER MAGNOLIA: Bloom in the Mist
